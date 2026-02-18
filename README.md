@@ -7,311 +7,255 @@
 
 ## 🚀 Executive Summary
 
-The **Smart Attendance System – Enterprise Edition** is a fully integrated AI-powered academic attendance and analytics platform designed for higher education institutions and private institutes.
+The **Smart Attendance System – Enterprise Edition** is an AI-powered academic attendance and analytics platform designed for universities and private institutes.
 
-This enterprise-grade solution combines:
+It integrates:
 
-* Artificial Intelligence (Face Recognition + Liveness Detection)
+* AI Face Recognition with Liveness Detection
 * GPS Geofencing
-* Academic Timetable Synchronization
+* Timetable Synchronization
 * Leave & Workflow Automation
 * Guardian Engagement Portal
-* Real-Time Notification Engine
-* Gamification & Performance Incentives
+* Real-Time Alerts
+* Gamification System
 
-The system is designed for **secure, scalable, and production-level deployment**.
+Built for **security, scalability, and enterprise deployment**.
 
 ---
 
-# 🏢 Target Market
+## 🏢 Target Market
 
 * Universities
 * Private Institutes
 * Technical Colleges
 * Training Centers
-* Schools (Advanced Level & Above)
 
-Business Model: **B2B SaaS (Software as a Service)**
-
----
-
-# ✨ Core Enterprise Features
+**Business Model:** B2B SaaS (Subscription-Based)
 
 ---
 
-## 1️⃣ AI-Based Face Recognition Attendance
+## ✨ Core Features
 
-**Technology Stack:** DeepFace + FaceNet + FastAPI
+### 1️⃣ AI Face Recognition
 
-**Capabilities:**
-
-* Biometric verification using embeddings (no image storage)
+* Biometric verification (no image storage)
 * Liveness detection (anti-spoofing)
-* 85% confidence threshold
-* <2 seconds verification time
-* Secure encrypted biometric storage
+* <2 seconds verification
+* Secure encrypted embeddings
 
-**Value Proposition:**
-
-* Eliminates proxy attendance
-* Improves academic integrity
-* Reduces manual effort by 90%
+**Benefit:** Eliminates proxy attendance.
 
 ---
 
-## 2️⃣ GPS-Based Campus Validation
+### 2️⃣ GPS Campus Validation
 
-**Technology:** Haversine Formula Geofencing
-
-**Capabilities:**
-
+* Geofencing using Haversine formula
 * Configurable campus radius
 * Mock location detection
-* Suspicious attempt logging
-* Optional validation toggle
 
-**Value Proposition:**
-
-* Ensures on-campus attendance
-* Prevents remote cheating
-* Institutional control over location rules
+**Benefit:** Ensures on-campus attendance only.
 
 ---
 
-## 3️⃣ Timetable Integration Engine
-
-**Capabilities:**
+### 3️⃣ Timetable Integration
 
 * Automatic subject detection
 * Class-hour validation
-* 15-minute grace period
-* Smart status (Present / Late / Absent)
-* Real-time synchronization
+* Grace period handling
+* Present / Late / Absent logic
 
-**Value Proposition:**
-
-* Eliminates manual subject selection
-* Prevents outside-time attendance fraud
-* Accurate academic tracking
+**Benefit:** Prevents time-based fraud.
 
 ---
 
-## 4️⃣ Enterprise Leave Management
+### 4️⃣ Leave Management
 
-**Capabilities:**
-
-* Document upload (PDF/Image)
+* Document upload
 * Lecturer approval workflow
-* Automatic attendance adjustments
-* Full leave history tracking
-* Secure file storage
+* Auto attendance adjustment
 
-**Value Proposition:**
-
-* Paperless workflow
-* Transparent approval system
-* Administrative efficiency
+**Benefit:** Fully paperless system.
 
 ---
 
-## 5️⃣ Parent / Guardian Portal
+### 5️⃣ Guardian Portal
 
-**Capabilities:**
-
-* Guardian registration
-* Weekly attendance summaries
+* Weekly summaries
 * Low attendance alerts (<80%)
-* Privacy-focused opt-in system
-* Real-time notification system
+* Privacy-focused opt-in
 
-**Value Proposition:**
-
-* Increased parental engagement
-* Early risk intervention
-* Improved student accountability
+**Benefit:** Increased accountability.
 
 ---
 
-## 6️⃣ Real-Time Alert Engine
+### 6️⃣ Real-Time Alerts
 
-**Automated Notifications:**
+* Automated weekly & daily notifications
+* Lecturer and student alerts
 
-* Weekly summaries (Sunday 6 PM)
-* Daily low attendance check (8 PM)
-* Lecturer alerts (>50% class absence)
-* Student performance warnings
-
-**Technology:** Cron scheduling + Email service
-
-**Value Proposition:**
-
-* Proactive academic monitoring
-* Reduced dropout risk
-* Institutional transparency
+**Benefit:** Early risk detection.
 
 ---
 
-## 7️⃣ Gamification & Motivation System
+### 7️⃣ Gamification System
 
-**Points System:**
-
-* Attendance: 10 points
-* Perfect Week: 50 points
-* Perfect Month: 200 points
-
-**Levels:**
-
-* Bronze
-* Silver
-* Gold
-* Platinum
-
-**Features:**
-
+* Points & Levels (Bronze → Platinum)
 * Leaderboards
 * Achievement badges
-* Auto-generated certificates
 
-**Value Proposition:**
-
-* Improves attendance rates
-* Encourages healthy competition
-* Increases student engagement
+**Benefit:** Improves attendance engagement.
 
 ---
 
-# 🔐 Enterprise Security Architecture
+## 🔐 Security
 
-* JWT-based authentication
+* JWT Authentication
 * Encrypted biometric storage
-* Input sanitization
-* Secure file validation
+* Input validation
+* File upload protection
 * GPS spoof detection
-* API rate limiting ready
-* Audit logging framework
 
-Security designed according to **modern web security best practices**.
+Built with modern web security standards.
 
 ---
 
-# 🏗 System Architecture Overview
+## 🏗 System Architecture
 
-Frontend: React (Port 5173)
-Backend: Node.js + Express (Port 5000)
-AI Service: FastAPI (Port 8000)
-Database: MongoDB
-Email Engine: Nodemailer
-Caching Layer: Redis
+* **Frontend:** React
+* **Backend:** Node.js + Express
+* **AI Service:** FastAPI
+* **Database:** MongoDB
+* **Email Service:** Nodemailer
+* **Cache (Optional):** Redis
 
-The system supports horizontal scaling and production deployment.
-
----
-
-# 📦 Deliverables Included
-
-### 18 New Files
-
-* AI Service Modules
-* Database Models
-* API Routes
-* Utility Functions
-* Cron Job Automation
-* Technical Documentation
-
-### 15 New Enterprise API Endpoints
-
-* Biometric registration
-* Attendance verification
-* Leave workflow
-* Guardian integration
-* Gamification endpoints
-
-Fully documented and structured for maintainability.
+Designed for scalable production deployment.
 
 ---
 
-# 💰 Business Model
+# 📥 Installation Guide
 
-### Option 1: Annual License
+### 🔗 Repository
 
-LKR 50,000 – 100,000 per institution
-
-### Option 2: Per Student Model
-
-LKR 200 per student per semester
-
-### Option 3: Enterprise Subscription
-
-Monthly recurring SaaS model
-
-Projected scalability:
-5 institutes × LKR 50,000 = LKR 250,000 annually (initial stage)
+```bash
+git clone https://github.com/Aum-Ahsan/AI-Powered-Smart-Attendance-System-Using-Face-Recognition.git
+cd AI-Powered-Smart-Attendance-System-Using-Face-Recognition
+```
 
 ---
 
-# 📊 Competitive Advantages
+## 🛠 Requirements
 
-| Feature          | Traditional Systems | Smart Attendance Enterprise |
-| ---------------- | ------------------- | --------------------------- |
-| Face Recognition | ❌                   | ✅                           |
-| GPS Validation   | ❌                   | ✅                           |
-| Parent Portal    | ❌                   | ✅                           |
-| Gamification     | ❌                   | ✅                           |
-| Automated Alerts | ❌                   | ✅                           |
-| AI Analytics     | ❌                   | ✅                           |
+* Node.js 18+
+* Python 3.10+
+* MongoDB 5.0+
+* Gmail App Password (for email alerts)
 
 ---
 
-# 🎯 Deployment Strategy
+## ⚙️ Setup Steps
 
-1. Pilot deployment in one department
-2. Collect performance metrics
-3. Improve system based on feedback
-4. Scale to full campus
-5. Expand to external institutions
+### 1️⃣ Backend
+
+```bash
+cd server
+npm install
+```
 
 ---
 
-# 📈 Future Roadmap
+### 2️⃣ AI Service
 
-* AI predictive dropout detection
-* Mobile app version
-* Cloud SaaS multi-tenant architecture
-* Blockchain attendance verification
+```bash
+cd ai-service
+python -m venv venv
+venv\Scripts\activate   # Windows
+pip install -r requirements.txt
+```
+
+---
+
+### 3️⃣ Configure Environment
+
+Edit `server/.env`:
+
+```env
+PORT=5000
+MONGO_URI=mongodb://127.0.0.1:27017/smart_attendance
+JWT_SECRET=your_secret
+
+AI_SERVICE_URL=http://localhost:8000
+
+CAMPUS_LATITUDE=your_lat
+CAMPUS_LONGITUDE=your_lon
+CAMPUS_RADIUS_METERS=500
+
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your-app-password
+```
+
+---
+
+### 4️⃣ Start Services
+
+**Terminal 1 – AI Service**
+
+```bash
+cd ai-service
+python main.py
+```
+
+**Terminal 2 – Backend**
+
+```bash
+cd server
+npm start
+```
+
+**Terminal 3 – Frontend**
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+---
+
+## 🌐 Access URLs
+
+* Frontend → [http://localhost:5173](http://localhost:5173)
+* Backend → [http://localhost:5000](http://localhost:5000)
+* AI Docs → [http://localhost:8000/docs](http://localhost:8000/docs)
+
+---
+
+## 💰 Business Model
+
+* Annual License: LKR 50,000+ per institution
+* Per Student: LKR 200 per semester
+* Enterprise Subscription Model
+
+---
+
+## 📈 Future Roadmap
+
+* AI dropout prediction
+* Mobile application
+* Multi-tenant cloud SaaS
 * Advanced analytics dashboard
 
 ---
 
-# 🏆 Academic & Entrepreneurship Alignment
+# 🎯 Conclusion
 
-This startup demonstrates:
-
-* Technology-Based Entrepreneurship
-* Process Innovation
-* Opportunity Recognition
-* Risk Management
-* Scalable Business Model
-* Enterprise Solution Design
-
-It aligns directly with the **Fundamentals of Entrepreneurship (AUX3221)** course outcomes.
-
----
-
-# 🎉 Conclusion
-
-The **Smart Attendance System – Enterprise Edition** is a secure, scalable, and intelligent academic management solution designed for modern educational institutions.
-
-It integrates:
+The **Smart Attendance System – Enterprise Edition** is a secure, intelligent, and scalable academic management solution combining:
 
 ✔ Artificial Intelligence
 ✔ Geolocation Security
 ✔ Workflow Automation
 ✔ Stakeholder Engagement
 ✔ Gamified Motivation
-✔ Enterprise-Level Security
 
-**Status: Production Ready**
-**Business Model: Scalable SaaS**
-**Market Fit: High Demand Sector**
-
-
+**Status:** Production Ready
+**Model:** Scalable SaaS
+**Market Fit:** High Demand
