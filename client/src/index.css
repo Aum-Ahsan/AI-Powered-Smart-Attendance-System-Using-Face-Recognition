@@ -1,0 +1,297 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Outfit", "Inter", "Segoe UI", sans-serif;
+
+  /* LIGHT THEME (NEW PROFESSIONAL DEFAULT) */
+  --bg-primary-main: #FFFFFF;
+  --bg-primary-alt: #F8FAFC;
+  --bg-gradient: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  --bg-card: #FFFFFF;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  --brand-primary: #1A365D;
+  /* University Navy */
+  --brand-secondary: #2B6CB0;
+  --brand-accent: #C0A080;
+  /* Subtle Gold Accent */
+  --border-color: #E2E8F0;
+  --border-focus: #1A365D;
+  --input-bg: #FFFFFF;
+  --btn-text: #FFFFFF;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --glass-accent-1: rgba(26, 54, 93, 0.03);
+  --glass-accent-2: rgba(192, 160, 128, 0.03);
+}
+
+.dark {
+  /* DARK THEME (OPTIONAL) */
+  --bg-primary-main: #0F172A;
+  --bg-primary-alt: #1E293B;
+  --bg-gradient: linear-gradient(180deg, #0F172A 0%, #1E293B 100%);
+  --bg-card: #1E293B;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --brand-primary: #38BDF8;
+  --brand-secondary: #0EA5E9;
+  --brand-accent: #FDE047;
+  --border-color: #334155;
+  --border-focus: #38BDF8;
+  --input-bg: #0F172A;
+  --btn-text: #0F172A;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+html {
+  font-size: 15px;
+  /* Slightly smaller for professional feel on large monitors */
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bg-primary-alt);
+  background-image:
+    radial-gradient(at 0% 0%, var(--glass-accent-1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, var(--glass-accent-2) 0, transparent 50%);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: all 0.3s ease;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 1600px;
+  /* Prevent over-stretch on ultra-wide monitors */
+  margin: 0 auto;
+  padding-bottom: 2rem;
+}
+
+/* =========================================
+   2. REUSABLE COMPONENTS
+   ========================================= */
+
+.glass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-lg);
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  animation: slideIn 0.5s ease-out;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.glass-card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.glass-card h1,
+.glass-card h2,
+.glass-card h3 {
+  color: var(--brand-primary);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.input-field:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.1);
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.875rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: var(--brand-primary);
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+  background: var(--brand-secondary);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--brand-primary);
+  border: 1px solid var(--brand-primary);
+  padding: 0.625rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-ghost:hover {
+  background: rgba(26, 54, 93, 0.05);
+}
+
+/* Table Styles */
+.table-container {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background: var(--bg-primary-alt);
+  padding: 1rem;
+  color: var(--brand-primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--border-color);
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+tr:hover td {
+  background: var(--bg-primary-alt);
+}
+
+/* Status Badges */
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-present {
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.badge-absent {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.badge-late {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 50;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--brand-primary);
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-lg);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 1.5rem;
+}
+
+.theme-toggle:hover {
+  transform: rotate(15deg) scale(1.1);
+  background: var(--brand-primary);
+  color: #FFFFFF;
+}
+
+/* Dark Mode Button Specifics */
+.dark .theme-toggle {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fbbf24;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(251, 191, 36, 0.15);
+}
+
+.dark .theme-toggle:hover {
+  background: #fbbf24;
+  color: #0f172a;
+  box-shadow: 0 0 30px rgba(251, 191, 36, 0.4);
+}
+
+/* Navbar Enhancement */
+.nav-link {
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: color 0.2s;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  color: var(--brand-primary);
+  background: var(--bg-primary-alt);
+}
+
+.nav-link.active {
+  color: var(--brand-primary);
+  font-weight: 600;
+}

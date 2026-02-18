@@ -1,0 +1,146 @@
+﻿
+> client@0.0.0 lint
+> eslint .
+
+
+C:\Users\PCCS\Downloads\smart-attendance-system-main\smart-attendance-system-main\client\src\pages\AdminDashboard.jsx
+   78:7   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  76 |       navigate('/');
+  77 |     } else {
+> 78 |       fetchAllUsers();
+     |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  79 |     }
+  80 |   }, [currentUser, navigate, fetchAllUsers]);
+  81 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           react-hooks/set-state-in-effect
+  153:14  error  'err' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   no-unused-vars
+  215:45  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  213 |         )}
+  214 |
+> 215 |         {viewState === 'student-filter' && <FilterSection targetView="student-list" btnText="Show Students" />}
+      |                                             ^^^^^^^^^^^^^ This component is created during render
+  216 |         {viewState === 'timetable-filter' && <FilterSection targetView="timetable-manage" btnText="Manage Schedule" />}
+  217 |         {viewState === 'lecturer-filter' && <FilterSection targetView="lecturers-list" btnText="Show Lecturers" includeYear={false} />}
+  218 |
+
+  168 |
+  169 |   // Sub-Components
+> 170 |   const FilterSection = ({ targetView, btnText, includeYear = true }) => (
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 171 |     <div className="glass-card animate-in zoom-in duration-300">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 172 |       <h2 className="text-2xl font-bold mb-6 text-theme-gold">Select Group</h2>
+      ΓÇª
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 189 |     </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 190 |   );
+      | ^^^^ The component is created during render here
+  191 |
+  192 |   return (
+  193 |     <div className="min-h-screen p-8 relative z-10 text-slate-200">                                                                     react-hooks/static-components
+  216:47  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  214 |
+  215 |         {viewState === 'student-filter' && <FilterSection targetView="student-list" btnText="Show Students" />}
+> 216 |         {viewState === 'timetable-filter' && <FilterSection targetView="timetable-manage" btnText="Manage Schedule" />}
+      |                                               ^^^^^^^^^^^^^ This component is created during render
+  217 |         {viewState === 'lecturer-filter' && <FilterSection targetView="lecturers-list" btnText="Show Lecturers" includeYear={false} />}
+  218 |
+  219 |         {/* Student List View */}
+
+  168 |
+  169 |   // Sub-Components
+> 170 |   const FilterSection = ({ targetView, btnText, includeYear = true }) => (
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 171 |     <div className="glass-card animate-in zoom-in duration-300">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 172 |       <h2 className="text-2xl font-bold mb-6 text-theme-gold">Select Group</h2>
+      ΓÇª
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 189 |     </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 190 |   );
+      | ^^^^ The component is created during render here
+  191 |
+  192 |   return (
+  193 |     <div className="min-h-screen p-8 relative z-10 text-slate-200">                                            react-hooks/static-components
+  217:46  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  215 |         {viewState === 'student-filter' && <FilterSection targetView="student-list" btnText="Show Students" />}
+  216 |         {viewState === 'timetable-filter' && <FilterSection targetView="timetable-manage" btnText="Manage Schedule" />}
+> 217 |         {viewState === 'lecturer-filter' && <FilterSection targetView="lecturers-list" btnText="Show Lecturers" includeYear={false} />}
+      |                                              ^^^^^^^^^^^^^ This component is created during render
+  218 |
+  219 |         {/* Student List View */}
+  220 |         {viewState === 'student-list' && (
+
+  168 |
+  169 |   // Sub-Components
+> 170 |   const FilterSection = ({ targetView, btnText, includeYear = true }) => (
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 171 |     <div className="glass-card animate-in zoom-in duration-300">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 172 |       <h2 className="text-2xl font-bold mb-6 text-theme-gold">Select Group</h2>
+      ΓÇª
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 189 |     </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 190 |   );
+      | ^^^^ The component is created during render here
+  191 |
+  192 |   return (
+  193 |     <div className="min-h-screen p-8 relative z-10 text-slate-200">  react-hooks/static-components
+
+C:\Users\PCCS\Downloads\smart-attendance-system-main\smart-attendance-system-main\client\src\pages\Dashboard.jsx
+   13:10  error  'isModelLoaded' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               no-unused-vars
+  104:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  102 |
+  103 |     loadResources();
+> 104 |     fetchStudentTimetable();
+      |     ^^^^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  105 |     fetchTodayAttendance();
+  106 |   }, [navigate, fetchStudentTimetable, fetchTodayAttendance, user]);
+  107 |  react-hooks/set-state-in-effect
+  119:15  error  'err' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             no-unused-vars
+
+C:\Users\PCCS\Downloads\smart-attendance-system-main\smart-attendance-system-main\client\src\pages\LecturerDashboard.jsx
+  46:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  44 |
+  45 |     useEffect(() => {
+> 46 |         fetchData();
+     |         ^^^^^^^^^ Avoid calling setState() directly within an effect
+  47 |     }, [fetchData]);
+  48 |
+  49 |     // 3. MANUAL ATTENDANCE HANDLER  react-hooks/set-state-in-effect
+  79:18  error  'err' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               no-unused-vars
+
+Γ£û 10 problems (10 errors, 0 warnings)
+
